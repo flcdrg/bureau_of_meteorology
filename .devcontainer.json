@@ -1,7 +1,7 @@
 {
     "name": "flcdrg/bureau_of_meteorology",
     "image": "mcr.microsoft.com/devcontainers/base:debian",
-    "postCreateCommand": "scripts/setup",
+    "postCreateCommand": "scripts/setup && curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/v1.6.3/install.sh -o /tmp/codegraph-install.sh && CODEGRAPH_VERSION=v1.6.3 sh /tmp/codegraph-install.sh",
     "forwardPorts": [
         8123
     ],
@@ -18,7 +18,8 @@
                 "github.vscode-pull-request-github",
                 "ms-python.python",
                 "ms-python.vscode-pylance",
-                "ryanluker.vscode-coverage-gutters"
+                "ryanluker.vscode-coverage-gutters",
+                "github.vscode-github-actions"
             ],
             "settings": {
                 "files.eol": "\n",
